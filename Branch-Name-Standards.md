@@ -1,0 +1,1 @@
+Branch names should not contain capital letters or whitespaces.
